@@ -1,4 +1,5 @@
 # NOTICE: THIS PROJECT HAS MOVED TO [CODEBERG][2]
+# Last updated at codeberg 2026-Apr-05
 
 # ipbarn
 
